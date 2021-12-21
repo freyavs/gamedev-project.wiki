@@ -1,6 +1,6 @@
 General idea: use practica 1 and 3, but now make it multiplayer so players have to race against eachother, idea is that you can create a lobby and friends can join you to race them
 
-First: delete all the widget menu stuff for now, and start from zero
+First: delete all the widget menu stuff for now, and start from zero (so we just have the landscape and castle etc, but no more pause menu etc. - for now)
 
 https://www.youtube.com/watch?v=GcZQ2o6LpDI&ab_channel=RyanLaley part 1 - goes through replicate etc, says there might be problems with springting between client and server etc, so tested this out but as my sprinting and jumping is not caused because of a local input, there's no problems with replicate
 
