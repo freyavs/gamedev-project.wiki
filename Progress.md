@@ -8,6 +8,16 @@ https://www.youtube.com/watch?v=Q8lpq6Fg7lY&ab_channel=RyanLaley part 2 - optimi
 
 https://www.youtube.com/watch?v=Ck1LZBxm_cc&ab_channel=RyanLaley part 3 - online doors, also does not yet seem very relevant right now
 
-https://www.youtube.com/watch?v=kOZeGgh24Yc&ab_channel=RyanLaley part 4 - how to sync values across multiple clients and the server using the rep-notify feature. This is actually handy for syncing the timers between all clients. Because now, the timer starts at different times etc, it would be better if only the server has control of the timer.
+https://www.youtube.com/watch?v=kOZeGgh24Yc&ab_channel=RyanLaley part 4 - how to sync values across multiple clients and the server using the rep-notify feature. This is actually handy for syncing the timers between all clients. Because now, the timer starts at different times etc, it would be better if only the server has control of the timer. - problem is that timer code is in thirdpersoncharacter, so anyway the timers wont sync up, for this we will have to have some more central logic, will see if thistutorial talks about it
+
+part 5-6 is over animation, dont have that yet so will wait with that
+
+part 7 is about shooting damage, dont have that either (maybe will add it)
+
+https://www.youtube.com/watch?v=AmFGRmfAEHs&ab_channel=RyanLaley part 8 - player scores i would actually like to use. At finishing the game, I should try to save the time in PlayerState. (also show player health etc. could keep going with that) - should also still move some logic to playercontroller as that would be better
+
+I want at the end to show a score of all the players that have finished
+
+
 
 
