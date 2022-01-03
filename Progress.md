@@ -18,7 +18,7 @@ https://www.youtube.com/watch?v=AmFGRmfAEHs&ab_channel=RyanLaley part 8 - player
 
 I want at the end to show a score of all the players that have finished - na veel struggle (character loopt over goldbar en alle zien de eind score) was uiteindelijk de oplossing om levelcompleted event naar controller te zetten. De controller is enkel aanwezig in de local client waardoor niet alle characters dus de levelend event opgeroepen worden. Komt ook perfect uit want de goldbar wordt enkel vernietigd voor de gefinishte actor wat ik eig wou
 
-Nu is nog het probleem dat de eind scores van de andere speler op 0 staan..
+Nu is nog het probleem dat de eind scores van de andere speler op 0 staan.. opl: player state aanpassen in character, en widget oproepen in controller (zo worden dus alle tijden van de spelers getoond) probleem is enkel nog dat de speler die al gedaan is geen geupdate tijden krijgt.. hoe fixen
 
 
 
