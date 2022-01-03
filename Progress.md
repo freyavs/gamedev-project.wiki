@@ -16,7 +16,9 @@ part 7 is about shooting damage, dont have that either (maybe will add it)
 
 https://www.youtube.com/watch?v=AmFGRmfAEHs&ab_channel=RyanLaley part 8 - player scores i would actually like to use. At finishing the game, I should try to save the time in PlayerState. (also show player health etc. could keep going with that) - should also still move some logic to playercontroller as that would be better
 
-I want at the end to show a score of all the players that have finished
+I want at the end to show a score of all the players that have finished - na veel struggle (character loopt over goldbar en alle zien de eind score) was uiteindelijk de oplossing om levelcompleted event naar controller te zetten. De controller is enkel aanwezig in de local client waardoor niet alle characters dus de levelend event opgeroepen worden. Komt ook perfect uit want de goldbar wordt enkel vernietigd voor de gefinishte actor wat ik eig wou
+
+Nu is nog het probleem dat de eind scores van de andere speler op 0 staan..
 
 
 
