@@ -20,7 +20,7 @@ I want at the end to show a score of all the players that have finished - na vee
 
 Nu is nog het probleem dat de eind scores van de andere speler op 0 staan.. opl: player state aanpassen in character, en widget oproepen in controller (zo worden dus alle tijden van de spelers getoond) probleem is enkel nog dat de speler die al gedaan is geen geupdate tijden krijgt.. hoe fixen
 
-om dit goed te krijgen heb ik zo veel zitten printen om te kijken wat de server uitvoert en wat de clients, uiteindelijk had ik een authority switch nodig en een custom event dat enkel wordt uitgevoerd op de server, om dus de lijst up te daten begint het te lukken maar het probleem is nu dat de player states niet updaten na het vernietigen van de goldbar
+om dit goed te krijgen heb ik zo veel zitten printen om te kijken wat de server uitvoert en wat de clients, uiteindelijk had ik een authority switch nodig en een custom event dat enkel wordt uitgevoerd op de server, om dus de lijst up te daten begint het te lukken maar het probleem is nu dat de player states niet updaten na het vernietigen van de goldbar - probleem is dat ik het mezelf moeilijk heb gemaakt door de goldbar te laten verdwijnen waardoor dat de events niet meer overal opgeroepen worden, aangezien dat gamestate specifiek is voor de lokale client en player state deel is van gamestate
 
 
 
