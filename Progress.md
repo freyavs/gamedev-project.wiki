@@ -25,8 +25,13 @@ Nu is nog het probleem dat de eind scores van de andere speler op 0 staan.. opl:
 om dit goed te krijgen heb ik zo veel zitten printen om te kijken wat de server uitvoert en wat de clients, uiteindelijk had ik een authority switch nodig en een custom event dat enkel wordt uitgevoerd op de server, om dus de lijst up te daten begint het te lukken maar het probleem is nu dat de player states niet updaten na het vernietigen van de goldbar - probleem is dat ik het mezelf moeilijk heb gemaakt door de goldbar te laten verdwijnen waardoor dat de events niet meer overal opgeroepen worden. Oplossing: goldbar invisible maken en enkel update time oproepen als de controller nog niet gefinished was - zo blijven de overlap events in alle clients gebeuren
 
 ### feature: sorteer de eindtijden
+probleem is dat player array van game state un read only array is dus we moeten eerst de array kopieren naar een andere array en dan rare blueprint functie met swap om de tijden te sorteren
 
+### feature: toon eindtijd op endmenu en HUD want dat gebeurt niet meer
+moest gewoon terug timer text instellen, kon ook gewoon in character dit aanpassen en code gebruiken die er al is
+heb ook HUD weggedaan als end menu wordt getoond
 
+### fix: globale timer voor alle spelers, nu verschillen de seconden soms nog van elkaar
 
 
 
