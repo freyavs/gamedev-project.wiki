@@ -14,13 +14,19 @@ part 5-6 is over animation, dont have that yet so will wait with that
 
 part 7 is about shooting damage, dont have that either (maybe will add it)
 
+### feature: lijst van eindscores (listView & endMenu struggles)
 https://www.youtube.com/watch?v=AmFGRmfAEHs&ab_channel=RyanLaley part 8 - player scores i would actually like to use. At finishing the game, I should try to save the time in PlayerState. (also show player health etc. could keep going with that) - should also still move some logic to playercontroller as that would be better
 
 I want at the end to show a score of all the players that have finished - na veel struggle (character loopt over goldbar en alle zien de eind score) was uiteindelijk de oplossing om levelcompleted event naar controller te zetten. De controller is enkel aanwezig in de local client waardoor niet alle characters dus de levelend event opgeroepen worden. Komt ook perfect uit want de goldbar wordt enkel vernietigd voor de gefinishte actor wat ik eig wou
 
+### fix: eind tijden updaten als nieuwe speler eindigt
 Nu is nog het probleem dat de eind scores van de andere speler op 0 staan.. opl: player state aanpassen in character, en widget oproepen in controller (zo worden dus alle tijden van de spelers getoond) probleem is enkel nog dat de speler die al gedaan is geen geupdate tijden krijgt.. hoe fixen
 
-om dit goed te krijgen heb ik zo veel zitten printen om te kijken wat de server uitvoert en wat de clients, uiteindelijk had ik een authority switch nodig en een custom event dat enkel wordt uitgevoerd op de server, om dus de lijst up te daten begint het te lukken maar het probleem is nu dat de player states niet updaten na het vernietigen van de goldbar - probleem is dat ik het mezelf moeilijk heb gemaakt door de goldbar te laten verdwijnen waardoor dat de events niet meer overal opgeroepen worden, aangezien dat gamestate specifiek is voor de lokale client en player state deel is van gamestate
+om dit goed te krijgen heb ik zo veel zitten printen om te kijken wat de server uitvoert en wat de clients, uiteindelijk had ik een authority switch nodig en een custom event dat enkel wordt uitgevoerd op de server, om dus de lijst up te daten begint het te lukken maar het probleem is nu dat de player states niet updaten na het vernietigen van de goldbar - probleem is dat ik het mezelf moeilijk heb gemaakt door de goldbar te laten verdwijnen waardoor dat de events niet meer overal opgeroepen worden. Oplossing: goldbar invisible maken en enkel update time oproepen als de controller nog niet gefinished was - zo blijven de overlap events in alle clients gebeuren
+
+### feature: sorteer de eindtijden
+
+
 
 
 
