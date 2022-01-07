@@ -32,7 +32,17 @@ moest gewoon terug timer text instellen, kon ook gewoon in character dit aanpass
 heb ook HUD weggedaan als end menu wordt getoond
 
 ### fix: globale timer voor alle spelers, nu verschillen de seconden soms nog van elkaar
+todo
 
+
+# Nieuw groot deel: sessies (games hosten, kiezen etc)
+https://www.youtube.com/watch?v=tcVEP2fqYmA&ab_channel=RyanLaley
+
+optie menu skippen we for noww
+
+- eerst zzorgen dat je main menu kan gebruiken - maak de widgets (zie screenshots) 
+- code voor host en connect session
+- subsystem steam verbinden
 
 
 
