@@ -43,6 +43,9 @@ optie menu skippen we for noww
 - eerst zzorgen dat je main menu kan gebruiken - maak de widgets (zie screenshots) 
 - code voor host en connect session
 - subsystem steam verbinden -> dit wss beter skippen, het is eigenlijk niet moeilijk om dit op te zetten werkt bijna gelijk aan LAN, juist dat je wat settings moet toevoegen en dan natuurlijk moet spelen vanuit 2 verschillende laptops en 2 verschillende steam accounts wat niet gaat voor mij, dus ik heb LAN settings gebruikt - om te testen moet je "play as client" doen
-- lobby maken: probleem camera lijkt niet te werken voor de clients
+- lobby maken: lobbycontroller etc, du sin OnlineGameInstance bij hostSession moeten we lobby level openen. Probleem camera lijkt niet te werken voor de clients - de camera verplaatst TODO oplossen nu heb ik gewoon een delay gezet maar moet beter kunnen
+- in lobby opties kunnen kiezen: hier niet maps want we hebben maar 1 level, hopelijk gaan ze wel een kleur van skin kunnen instellen
+  --> belangrijk om canvas visibility op visible te zetten en niet op not hit-testable zodat de muis zichtbaar blijft
+- start match button: execute commando, TODO loading screen want nu ziet het er wat raar uit
 
 
