@@ -47,5 +47,5 @@ optie menu skippen we for noww
 - in lobby opties kunnen kiezen: hier niet maps want we hebben maar 1 level, hopelijk gaan ze wel een kleur van skin kunnen instellen
   --> belangrijk om canvas visibility op visible te zetten en niet op not hit-testable zodat de muis zichtbaar blijft
 - start match button: execute commando, TODO loading screen want nu ziet het er wat raar uit
-
+- player list die kleur, naam en kijkt of speler klaar is
 
