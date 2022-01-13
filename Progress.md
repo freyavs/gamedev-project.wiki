@@ -48,4 +48,8 @@ optie menu skippen we for noww
   --> belangrijk om canvas visibility op visible te zetten en niet op not hit-testable zodat de muis zichtbaar blijft
 - start match button: execute commando, TODO loading screen want nu ziet het er wat raar uit
 - player list die kleur, naam en kijkt of speler klaar is
+- kleur instellen: er is geen widget voor dus 3 sliders, en dan instellen dat character verandert van kleur
+   --> punt is dat het hier beter zou zijn om een soort "ready" feature te maken zodat kleur geupdate wordt voor iedereen als speler op "klaar" drukt en dan komt er bv een vinkje ofzo.. ma tbh het is echt nog veel werk dus geen tijdddd
+  --> probleem is enkel server kleur veranderen toont in player lijst, dus er is nog iets fout: oplossing was server-functio oproepen vanuit de widget en niet vanuit de lobbycontroller
+ --> nog probleem: bij spawnen wordt enkel lokale speler zijn kleur upgedate
 
