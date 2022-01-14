@@ -55,3 +55,10 @@ optie menu skippen we for noww
 - volgende punt was zorgen dat een speler niet een sessie kan joinen die ondertussen al gestart is: destroySession zodat ie niet meer zichtbaar is en kick speler als hij toch nog kon joinen
 - ook bij het joinen moet speler  naam geupdate worden maar die zit in player state
 
+## widgets opkuisen
+### estetic
+- fonts wat aanpassen etc maar eigenlijk niet meer
+- kleuren aanduiden bij kleuren mixen RGB
+### main menu en lobby hebben allebei loading screen nodig
+- gewoon tekst op loading zetten bij "join session" button ipv sessions found
+- bij lobby moeten eigenlijk de spelers mss wel best verdwijnen, makkelijk bij host omdat die gewoon een knop heeft maar client ziet er eig niet raar uit als server op de knop heeft gedrukt 
