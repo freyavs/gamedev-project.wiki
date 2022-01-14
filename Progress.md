@@ -51,5 +51,6 @@ optie menu skippen we for noww
 - kleur instellen: er is geen widget voor dus 3 sliders, en dan instellen dat character verandert van kleur
    --> punt is dat het hier beter zou zijn om een soort "ready" feature te maken zodat kleur geupdate wordt voor iedereen als speler op "klaar" drukt en dan komt er bv een vinkje ofzo.. ma tbh het is echt nog veel werk dus geen tijdddd
   --> probleem is enkel server kleur veranderen toont in player lijst, dus er is nog iets fout: oplossing was server-functio oproepen vanuit de widget en niet vanuit de lobbycontroller
- --> nog probleem: bij spawnen wordt enkel lokale speler zijn kleur upgedate
+ --> nog probleem: bij spawnen wordt enkel lokale speler zijn kleur upgedate - met repNotify kleur instellen door een on-server functie aan te roepen vanuit controller in de character
+- volgende punt was zorgen dat een speler niet een sessie kan joinen die ondertussen al gestart is: destroySession zodat ie niet meer zichtbaar is en kick speler als hij toch nog kon joinen
 
