@@ -53,4 +53,5 @@ optie menu skippen we for noww
   --> probleem is enkel server kleur veranderen toont in player lijst, dus er is nog iets fout: oplossing was server-functio oproepen vanuit de widget en niet vanuit de lobbycontroller
  --> nog probleem: bij spawnen wordt enkel lokale speler zijn kleur upgedate - met repNotify kleur instellen door een on-server functie aan te roepen vanuit controller in de character
 - volgende punt was zorgen dat een speler niet een sessie kan joinen die ondertussen al gestart is: destroySession zodat ie niet meer zichtbaar is en kick speler als hij toch nog kon joinen
+- ook bij het joinen moet speler  naam geupdate worden maar die zit in player state
 
