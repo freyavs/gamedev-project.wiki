@@ -69,3 +69,6 @@ optie menu skippen we for noww
 ### main menu en lobby hebben allebei loading screen nodig
 - gewoon tekst op loading zetten bij "join session" button ipv sessions found
 - bij lobby moeten eigenlijk de spelers mss wel best verdwijnen, makkelijk bij host omdat die gewoon een knop heeft maar client ziet er eig niet raar uit als server op de knop heeft gedrukt 
+
+## conclusie
+Iets maken voor multiplayer is veel meer werk in de achtergrond, je wilt bv iets simpels doen maar je moet altijd denken op welke manier wil ik dat client en servermet elkaar communiceren en uitproberen wat werkt of niet
