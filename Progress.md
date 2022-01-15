@@ -29,7 +29,7 @@ Nu is nog het probleem dat de eind scores van de andere speler op 0 staan.. opl:
 om dit goed te krijgen heb ik zo veel zitten printen om te kijken wat de server uitvoert en wat de clients, uiteindelijk had ik een authority switch nodig en een custom event dat enkel wordt uitgevoerd op de server, om dus de lijst up te daten begint het te lukken maar het probleem is nu dat de player states niet updaten na het vernietigen van de goldbar - probleem is dat ik het mezelf moeilijk heb gemaakt door de goldbar te laten verdwijnen waardoor dat de events niet meer overal opgeroepen worden. Oplossing: goldbar invisible maken en enkel update time oproepen als de controller nog niet gefinished was - zo blijven de overlap events in alle clients gebeuren
 
 
-het ding is dat nu er dus een server functie wordt opgeroepen die dus voor alle spelers zegt dat ze hun lijsten moeten updaten maar volgens mij is er wss wel een betere optimalere manier om dit te doen
+het ding is dat nu er dus een server functie wordt opgeroepen die dus voor alle spelers zegt dat ze hun lijsten moeten updaten maar volgens mij is er wss wel een betere optimalere manier om dit te doen. Technisch gezien zou het beter zijn om de sort array enkel bij de initiele ending te doen en vanaf dan kan je gewoon spelers toevoegen aan de eindlijst maar jaaaa
 
 ### feature: sorteer de eindtijden
 probleem is dat player array van game state un read only array is dus we moeten eerst de array kopieren naar een andere array en dan rare blueprint functie met swap om de tijden te sorteren
