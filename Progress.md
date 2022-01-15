@@ -16,6 +16,7 @@ part 7 is about shooting damage, dont have that either (maybe will add it)
 
 ### feature: potions en goldbar updaten voor multiplayer
 Hier had ik heel wat problemen mee, ik wou dat een potion verdwijnt als een speler erover gaat, maar het nog steeds zichtbaar is voor de andere spelers. In multiplayer is dit niet perse het simpelste omdat je dus op 1 client iets anders moet doen dan in de andere clients, en omdat de server ook bijna alle events recieved waardoot tijdens het proberen vaak de server ook opeens het object niet meer zag. Op een punt leek het te werken met destroy, maar dan ontving de client van het destroyde object niet meer de overlap events van de andere spelers waardoor bv hun eindtijden etc nietmeer geupdate werden. Uiteindelijk was de oplossing de potion op invisible zetten en zorgen dat de speler niet meerdere keren kan geboost worden. Bij de goldbar was de oplossing dus ook een finishedLevel variabele waardoor hij niet meerdere keren kon eindigen moest hij toch nog overlappen.
+--> dit was echt een van de moeilijkste delen eig omdat er niet echt specifieke tutorials waren voor hoe ik wou dat het werkte
 
 ### feature: lijst van eindscores (listView & endMenu struggles)
 https://www.youtube.com/watch?v=AmFGRmfAEHs&ab_channel=RyanLaley part 8 - player scores i would actually like to use. At finishing the game, I should try to save the time in PlayerState. (also show player health etc. could keep going with that) - should also still move some logic to playercontroller as that would be better
