@@ -74,3 +74,9 @@ optie menu skippen we for noww
 - Iets maken voor multiplayer is veel meer werk in de achtergrond, je wilt bv iets simpels doen maar je moet altijd denken op welke manier wil ik dat client en servermet elkaar communiceren en uitproberen wat werkt of niet - want je moet bij veel functies vaak kijjken welke replicate je nodig hebt etc
 - tbh veel over widgets geleerd en hoe ze beter te plaatsen door al die menu gezever
 - heb ook 2 manieren van lijsten maken gezien en tbh het gebruiken van een vertical box is veel makkelijekr dan een list view (de ene voor de eind lijst de andere voorde speler lijst in het begin van de lobby)
+
+## dingen om te verbeteren
+- duidelijk de aestethics van heel het spel zoals vooral het main menu en de lobby
+- geweldig zou zijn om natuurlijk ook levels te selecteren en dus meerdere levels te hebben
+- eventueel optimalisaties voor multiplayer bekijken om alles efficienter en sneller te laten runnen, er zijn wss zeker wat onnodige dingen
+- optie/pauze menu in het main menu en tijdens het spel
