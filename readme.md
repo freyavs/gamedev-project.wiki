@@ -31,6 +31,7 @@
 - quit button
 - eind menu eind tijd en tijd in lijst komen niet overeen
 - eind menu is d emuis niet zichtbaar dus dit moet beter kunnen
+- wss wordt je ook nog teruggestuurd door gele potion, eind menu moet gewoon muis enz gefixt worden
 ----
 
 # Diseño del juego
