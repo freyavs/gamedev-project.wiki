@@ -12,13 +12,19 @@ Pero ahora, el jugador podrá empezar su propia sesión o elegir una sesión de 
 
 # Proceso
 
-## Preproducción (Oct 29)
+## Preproducción (Dec 21)
 
 #### Planificación
+Para ver si esta idea realmente funciona, tengo que convertir el juego de la practica 3 a un juego que funcione de forma multijugador. También tengo que añadir al fin del juego una lista de los jugadores que ya han terminado las pruebas, ordenado de más rápido a más lento.
 
+Después, puedo ir añadiendo el menú principal para las sesiones, y el lobby para elegir un color y empezar el juego. Ya que en esta práctica no hay una lista con cosas que tiene que tener el juego, podemos ver a donde llegamos y si queda tiempo para añadir más, o para dejar unas cosas.
 
 #### Estética
-El "spruce forest" tiene dos tipos de árboles: para el verano y para el invierno. Por eso tenía que decidir si me gustaría que el juego se encuentre en el invierno o en el verano/otoño. Elegí el entorno de invierno porque eso le da un poco más de misterio al castillo y las montañas.
+Nos quedamos con la estética del juego de la practica 3, con el bosque y la nieve. Ahora, porque vamos añadiendo algunos menús (menú principal y lobby), ahí también queremos que la estética se coincide con el juego mismo.  
+
+Porque no sé que difícil será todo esto, me enfocaré en funcionamiento primero. Al sobrar tiempo, intentaré de ir mejorando la estética de los menús.
+
+#### Prototipos
 
 ## Producción
 
@@ -44,6 +50,7 @@ El "spruce forest" tiene dos tipos de árboles: para el verano y para el inviern
 
 #### HUD elemento permanente (Nov 13)
 
+## Postproducción
 
 ----
 
