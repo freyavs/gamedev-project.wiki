@@ -38,6 +38,7 @@ het ding is dat nu er dus een server functie wordt opgeroepen die dus voor alle 
 
 ## dingen om te verbeteren
 - duidelijk de aestethics van heel het spel zoals vooral het main menu en de lobby
+- loading menus voor zowel host als client, betere loading screens
 - geweldig zou zijn om natuurlijk ook levels te selecteren en dus meerdere levels te hebben
 - eventueel optimalisaties voor multiplayer bekijken om alles efficienter en sneller te laten runnen, er zijn wss zeker wat onnodige dingen
 - optie/pauze menu in het main menu en tijdens het spel
