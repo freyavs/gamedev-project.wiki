@@ -26,15 +26,46 @@ Cada vez que termina un jugador, usamos un "authority switch" y un evento que es
 
 La lista de jugadores se encuentra en el GameState, y es un array que no se puede cambiar, así que primero tenemos que copiarlo a otro array. El ordenar se hace con un algoritmo que va comparando los tiempos y usa la función "swap", para intercambiar jugadores en la lista.
 
+#### Mostrar el tiempo en HUD (Jan 4)
+Aunque ya tenemos la lista de tiempos de los jugadores, para esos usamos el tiempo del mundo y ya no usamos un contador. La razón es porque a veces el contador se retrasa mucho en comparación con el tiempo del servidor, y era mejor usar el "worldTime". Así que tenemos que cambiar eso también en el HUD. Para esto, usamos un "Timer" de UE, que cada segundo actualiza el texto que está mostrado en el HUD. No utilizamos un "EventTick" porque eso actualizaría demasiadas veces el texto innecesariamente, porque solo mostramos los segundos y no los microsegundos, ...
+
+Algo para notar es que aun los "worldTime" de los jugadores no son exactamente igual, y sería mejor que solamente el servidor guarda el tiempo. Pero al jugar el jugador no se va a dar cuenta, porque no va a estar con 3 ventanas jugando y ver que un cliente está retrasado 0,5 segundos. Por eso, al tener más tiempo sería algo para mejorar, pero no rompe el juego.
+
+#### Actualizar las pócimas para multijugador
+
+#### Menu principal
+
+##### Widgets
+
+##### Host and join session on LAN
+
+#### Menu Lobby
+##### Start match button
+##### Player list
+##### Elegir color
+
+#### Kickk player when joining sessoin in progress
+
+#### Clean up widgets
+-main en lobby
+- loading screens
+- end menu
+
 ## Postproducción
 
+- camera in lobby sprong altijd binnen het lichaam, moest een instelling uitzetten
+- kleur van spelers die geen kleur hebben gekozen is zwart in de server
+- error msg testen maar dat gaat niet
+- restart button
+- quit button
+- eind menu eind tijd en tijd in lijst komen niet overeen
+- eind menu is d emuis niet zichtbaar dus dit moet beter kunnen
 ----
 
 # Diseño del juego
 ## Jugabilidad
 
-### Mecánicaprobleem is dat player array van game state un read only array is dus we moeten eerst de array kopieren naar een andere array en dan rare blueprint functie met swap om de tijden te sorteren
-
+### Mecánicas
 
 **Salud**
 - El jugador se muere con un solo golpe o toque de un objeto enemigo.
