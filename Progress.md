@@ -1,38 +1,20 @@
-General idea: use practica 1 and 3, but now make it multiplayer so players have to race against eachother, idea is that you can create a lobby and friends can join you to race them
-
-First: delete all the widget menu stuff for now, and start from zero (so we just have the landscape and castle etc, but no more pause menu etc. - for now)
 
 https://www.youtube.com/watch?v=GcZQ2o6LpDI&ab_channel=RyanLaley part 1 - goes through replicate etc, says there might be problems with sprinting between client and server etc, so tested this out but as my sprinting and jumping is not caused because of a local input, there's no problems with replicate
 
 https://www.youtube.com/watch?v=Q8lpq6Fg7lY&ab_channel=RyanLaley part 2 - optimizing with relevancy (what data should be sent to server/client or not) - for now i will wait with this as it isnt critical to the functioning of the project
 
-https://www.youtube.com/watch?v=Ck1LZBxm_cc&ab_channel=RyanLaley part 3 - online doors, also does not yet seem very relevant right now
-
 https://www.youtube.com/watch?v=kOZeGgh24Yc&ab_channel=RyanLaley part 4 - how to sync values across multiple clients and the server using the rep-notify feature. This is actually handy for syncing the timers between all clients. Because now, the timer starts at different times etc, it would be better if only the server has control of the timer. - problem is that timer code is in thirdpersoncharacter, so anyway the timers wont sync up, for this we will have to have some more central logic, will see if thistutorial talks about it
-
-part 5-6 is over animation, dont have that yet so will wait with that
-
-part 7 is about shooting damage, dont have that either (maybe will add it)
 
 ### feature: potions en goldbar updaten voor multiplayer
 Hier had ik heel wat problemen mee, ik wou dat een potion verdwijnt als een speler erover gaat, maar het nog steeds zichtbaar is voor de andere spelers. In multiplayer is dit niet perse het simpelste omdat je dus op 1 client iets anders moet doen dan in de andere clients, en omdat de server ook bijna alle events recieved waardoot tijdens het proberen vaak de server ook opeens het object niet meer zag. Op een punt leek het te werken met destroy, maar dan ontving de client van het destroyde object niet meer de overlap events van de andere spelers waardoor bv hun eindtijden etc nietmeer geupdate werden. Uiteindelijk was de oplossing de potion op invisible zetten en zorgen dat de speler niet meerdere keren kan geboost worden. Bij de goldbar was de oplossing dus ook een finishedLevel variabele waardoor hij niet meerdere keren kon eindigen moest hij toch nog overlappen.
 --> dit was echt een van de moeilijkste delen eig omdat er niet echt specifieke tutorials waren voor hoe ik wou dat het werkte
 
-### feature: lijst van eindscores (listView & endMenu struggles)
-https://www.youtube.com/watch?v=AmFGRmfAEHs&ab_channel=RyanLaley part 8 - player scores i would actually like to use. At finishing the game, I should try to save the time in PlayerState. (also show player health etc. could keep going with that) - should also still move some logic to playercontroller as that would be better
-
-I want at the end to show a score of all the players that have finished - na veel struggle (character loopt over goldbar en alle zien de eind score) was uiteindelijk de oplossing om levelcompleted event naar controller te zetten. De controller is enkel aanwezig in de local client waardoor niet alle characters dus de levelend event opgeroepen worden. Komt ook perfect uit want de goldbar wordt enkel vernietigd voor de gefinishte actor wat ik eig wou
 
 ### fix: eind tijden updaten als nieuwe speler eindigt
-Nu is nog het probleem dat de eind scores van de andere speler op 0 staan.. opl: player state aanpassen in character, en widget oproepen in controller (zo worden dus alle tijden van de spelers getoond) probleem is enkel nog dat de speler die al gedaan is geen geupdate tijden krijgt.. hoe fixen
-
-om dit goed te krijgen heb ik zo veel zitten printen om te kijken wat de server uitvoert en wat de clients, uiteindelijk had ik een authority switch nodig en een custom event dat enkel wordt uitgevoerd op de server, om dus de lijst up te daten begint het te lukken maar het probleem is nu dat de player states niet updaten na het vernietigen van de goldbar - probleem is dat ik het mezelf moeilijk heb gemaakt door de goldbar te laten verdwijnen waardoor dat de events niet meer overal opgeroepen worden. Oplossing: goldbar invisible maken en enkel update time oproepen als de controller nog niet gefinished was - zo blijven de overlap events in alle clients gebeuren
-
 
 het ding is dat nu er dus een server functie wordt opgeroepen die dus voor alle spelers zegt dat ze hun lijsten moeten updaten maar volgens mij is er wss wel een betere optimalere manier om dit te doen. Technisch gezien zou het beter zijn om de sort array enkel bij de initiele ending te doen en vanaf dan kan je gewoon spelers toevoegen aan de eindlijst maar jaaaa
 
-### feature: sorteer de eindtijden
-probleem is dat player array van game state un read only array is dus we moeten eerst de array kopieren naar een andere array en dan rare blueprint functie met swap om de tijden te sorteren
+
 
 ### feature: toon eindtijd op endmenu en HUD want dat gebeurt niet meer
 moest gewoon terug timer text instellen, kon ook gewoon in character dit aanpassen en code gebruiken die er al is
