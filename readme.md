@@ -2,27 +2,8 @@
 
 ## Producción
 
-#### Los menús (Oct 29)
+#### Menú final con lista de jugadores (Dec 22)
 
-
-#### El HUD - paso 1 (Nov 3)
-
-
-#### Un entorno natural - landscape (Nov 4)
-
-
-#### Un entorno natural - foliage (Nov 5)
-
-#### Mejorar la practica 1 (Nov 10 y Nov 16)
-
-
-
-#### El menú inicial (Nov 12)
-
-#### Background y más foliage (Nov 13)
-
-
-#### HUD elemento permanente (Nov 13)
 
 ## Postproducción
 
@@ -67,14 +48,14 @@
 
 ### Los enemigos
 Los enemigos del jugador son objetos. Hay dos tipos:
-- Objetos móviles: Hay rocas en forma de bolas que se caen por la muralla, y después ruedan hacia el agua. El jugador no puede tocarlas o se muere y va al último checkpoint. También hay los cubos de piedras que se mueven de un lado al otro, que pueden matar al jugador y mandarle al último checkpoint.
+- Objetos móviles: Hay rocas en forma de bolas que se caen por la muralla, y después ruedan hacia el agua. El jugador no puede tocarlas o se muere y va al último punto de control. También hay los cubos de piedras que se mueven de un lado al otro, que pueden matar al jugador y mandarle al último punto de control.
 - Objetos estáticos: Son objetos que no se mueven, pero también pueden matar al jugador, como el agua o las cuerdas adentro del castillo.
 
 Además, hay una prueba especial que matara al jugador si no llega en un tiempo predeterminado. Aquí, el tiempo es el enemigo.
 
 ### Los powerups
 - Las pócimas rojas: incrementan por unos segundos la altura de saltos del jugador
-- Las pócimas amarillas: incrementan por 30 segundos la velocidad del jugador
+- Las pócimas amarillas: incrementan por unos segundos la velocidad del jugador
 
 ### Los niveles
-Hay un nivel, con varias pruebas, que se puede encontrar aquí: https://github.com/DEV21-G07/practica3/wiki/Las-pruebas
+Hay un nivel, con varias pruebas, que se puede encontrar aquí: https://github.com/freyavs/DEV21-VanSpeybroeck/wiki/Las-pruebas
