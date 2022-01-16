@@ -24,6 +24,8 @@ Al fin el problema tenía mucho sentido. Al destruir el lingote, ese cliente ya 
 
 Cada vez que termina un jugador, usamos un "authority switch" y un evento que está llamado por el servidor y NO por los clientes, así que solamente se ejecuta en el servidor, y el servidor avisa a los clientes. (Esta es una opción de "replicate" llamado "run on server"). El evento dice a todos los controladores que tienen que actualizar su lista de jugadores terminados. Así que cada controlador va ordenando la nueva lista de jugadores con sus tiempos, borran el menú final actual, y lo muestran de nuevo con la nueva lista.
 
+La lista de jugadores se encuentra en el GameState, y es un array que no se puede cambiar, así que primero tenemos que copiarlo a otro array. El ordenar se hace con un algoritmo que va comparando los tiempos y usa la función "swap", para intercambiar jugadores en la lista.
+
 ## Postproducción
 
 ----
@@ -31,7 +33,9 @@ Cada vez que termina un jugador, usamos un "authority switch" y un evento que es
 # Diseño del juego
 ## Jugabilidad
 
-### Mecánica
+### Mecánicaprobleem is dat player array van game state un read only array is dus we moeten eerst de array kopieren naar een andere array en dan rare blueprint functie met swap om de tijden te sorteren
+
+
 **Salud**
 - El jugador se muere con un solo golpe o toque de un objeto enemigo.
 - Saltando en el agua matará al jugador.
