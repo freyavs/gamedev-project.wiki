@@ -5,11 +5,6 @@ https://www.youtube.com/watch?v=Q8lpq6Fg7lY&ab_channel=RyanLaley part 2 - optimi
 
 https://www.youtube.com/watch?v=kOZeGgh24Yc&ab_channel=RyanLaley part 4 - how to sync values across multiple clients and the server using the rep-notify feature. This is actually handy for syncing the timers between all clients. Because now, the timer starts at different times etc, it would be better if only the server has control of the timer. - problem is that timer code is in thirdpersoncharacter, so anyway the timers wont sync up, for this we will have to have some more central logic, will see if thistutorial talks about it
 
-### feature: potions en goldbar updaten voor multiplayer
-Hier had ik heel wat problemen mee, ik wou dat een potion verdwijnt als een speler erover gaat, maar het nog steeds zichtbaar is voor de andere spelers. In multiplayer is dit niet perse het simpelste omdat je dus op 1 client iets anders moet doen dan in de andere clients, en omdat de server ook bijna alle events recieved waardoot tijdens het proberen vaak de server ook opeens het object niet meer zag. Op een punt leek het te werken met destroy, maar dan ontving de client van het destroyde object niet meer de overlap events van de andere spelers waardoor bv hun eindtijden etc nietmeer geupdate werden. Uiteindelijk was de oplossing de potion op invisible zetten en zorgen dat de speler niet meerdere keren kan geboost worden. Bij de goldbar was de oplossing dus ook een finishedLevel variabele waardoor hij niet meerdere keren kon eindigen moest hij toch nog overlappen.
---> dit was echt een van de moeilijkste delen eig omdat er niet echt specifieke tutorials waren voor hoe ik wou dat het werkte
-
-
 ### fix: eind tijden updaten als nieuwe speler eindigt
 het ding is dat nu er dus een server functie wordt opgeroepen die dus voor alle spelers zegt dat ze hun lijsten moeten updaten maar volgens mij is er wss wel een betere optimalere manier om dit te doen. Technisch gezien zou het beter zijn om de sort array enkel bij de initiele ending te doen en vanaf dan kan je gewoon spelers toevoegen aan de eindlijst maar jaaaa
 
