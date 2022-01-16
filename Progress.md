@@ -11,17 +11,7 @@ Hier had ik heel wat problemen mee, ik wou dat een potion verdwijnt als een spel
 
 
 ### fix: eind tijden updaten als nieuwe speler eindigt
-
 het ding is dat nu er dus een server functie wordt opgeroepen die dus voor alle spelers zegt dat ze hun lijsten moeten updaten maar volgens mij is er wss wel een betere optimalere manier om dit te doen. Technisch gezien zou het beter zijn om de sort array enkel bij de initiele ending te doen en vanaf dan kan je gewoon spelers toevoegen aan de eindlijst maar jaaaa
-
-
-
-### feature: toon eindtijd op endmenu en HUD want dat gebeurt niet meer
-moest gewoon terug timer text instellen, kon ook gewoon in character dit aanpassen en code gebruiken die er al is
-heb ook HUD weggedaan als end menu wordt getoond
-
-### fix: globale timer voor alle spelers, nu verschillen de seconden soms nog van elkaar
-todo
 
 
 # Nieuw groot deel: sessies (games hosten, kiezen etc)
@@ -51,15 +41,6 @@ optie menu skippen we for noww
 ### main menu en lobby hebben allebei loading screen nodig
 - gewoon tekst op loading zetten bij "join session" button ipv sessions found
 - bij lobby moeten eigenlijk de spelers mss wel best verdwijnen, makkelijk bij host omdat die gewoon een knop heeft maar client ziet er eig niet raar uit als server op de knop heeft gedrukt 
-
-@## postsproduction fixes
-- camera in lobby sprong altijd binnen het lichaam, moest een instelling uitzetten
-- kleur van spelers die geen kleur hebben gekozen is zwart in de server
-- error msg testen maar dat gaat niet
-- restart button
-- quit button
-- eind menu eind tijd en tijd in lijst komen niet overeen
-- eind menu is d emuis niet zichtbaar dus dit moet beter kunnen
 
 
 ## conclusie
