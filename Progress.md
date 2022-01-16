@@ -10,13 +10,7 @@ het ding is dat nu er dus een server functie wordt opgeroepen die dus voor alle 
 
 
 # Nieuw groot deel: sessies (games hosten, kiezen etc)
-https://www.youtube.com/watch?v=tcVEP2fqYmA&ab_channel=RyanLaley
 
-optie menu skippen we for noww
-
-- eerst zzorgen dat je main menu kan gebruiken - maak de widgets (zie screenshots) : MainMenu level en in de level blueprint roep je de widget op
-- code voor host en connect session
-- subsystem steam verbinden -> dit wss beter skippen, het is eigenlijk niet moeilijk om dit op te zetten werkt bijna gelijk aan LAN, juist dat je wat settings moet toevoegen en dan natuurlijk moet spelen vanuit 2 verschillende laptops en 2 verschillende steam accounts wat niet gaat voor mij, dus ik heb LAN settings gebruikt - om te testen moet je "play as client" doen
 - lobby maken: lobbycontroller etc, du sin OnlineGameInstance bij hostSession moeten we lobby level openen. Probleem camera lijkt niet te werken voor de clients - de camera verplaatst  nu heb ik gewoon een delay gezet maar moet beter kunnen: opplossing was om auto manage active camera in de controller uit te zetten
 - in lobby opties kunnen kiezen: hier niet maps want we hebben maar 1 level, hopelijk gaan ze wel een kleur van skin kunnen instellen
   --> belangrijk om canvas visibility op visible te zetten en niet op not hit-testable zodat de muis zichtbaar blijft
@@ -40,8 +34,7 @@ optie menu skippen we for noww
 
 ## conclusie
 - Iets maken voor multiplayer is veel meer werk in de achtergrond, je wilt bv iets simpels doen maar je moet altijd denken op welke manier wil ik dat client en servermet elkaar communiceren en uitproberen wat werkt of niet - want je moet bij veel functies vaak kijjken welke replicate je nodig hebt etc
-- tbh veel over widgets geleerd en hoe ze beter te plaatsen door al die menu gezever
-- heb ook 2 manieren van lijsten maken gezien en tbh het gebruiken van een vertical box is veel makkelijekr dan een list view (de ene voor de eind lijst de andere voorde speler lijst in het begin van de lobby)
+
 
 ## dingen om te verbeteren
 - duidelijk de aestethics van heel het spel zoals vooral het main menu en de lobby
