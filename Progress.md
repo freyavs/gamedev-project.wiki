@@ -43,3 +43,4 @@ er zijn direct al een paar problemen:
 - geweldig zou zijn om natuurlijk ook levels te selecteren en dus meerdere levels te hebben
 - eventueel optimalisaties voor multiplayer bekijken om alles efficienter en sneller te laten runnen, er zijn wss zeker wat onnodige dingen
 - optie/pauze menu in het main menu en tijdens het spel
+- spelerlijst globaal bijhouden zodat niet elke client moet updaten en dat bij verlaten van het spel zijn score blijft voor de andere spelers
