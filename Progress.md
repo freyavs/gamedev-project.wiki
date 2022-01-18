@@ -1,3 +1,8 @@
+! Executie programma:
+OF je speelt via een new editor window (PIE) met meer dan 2 clients, en je stelt in play as client
+OF je speelt een stand alone game maar max 2 clients want meer is zeeer zeer moeilijk voor de laptop en dan is er te veel lag voor het spel
+of je speelt via de executable maar daar kan je maar 1 tegelijk van openen?
+
 ### fix: eind tijden updaten als nieuwe speler eindigt
 het ding is dat nu er dus een server functie wordt opgeroepen die dus voor alle spelers zegt dat ze hun lijsten moeten updaten maar volgens mij is er wss wel een betere optimalere manier om dit te doen. Technisch gezien zou het beter zijn om de sort array enkel bij de initiele ending te doen en vanaf dan kan je gewoon spelers toevoegen aan de eindlijst maar jaaaa
 
@@ -34,7 +39,7 @@ er zijn direct al een paar problemen:
 
 ### nog fixes:
 - het eind menu kunnen tonen en verbergen want er was wat problemen met hoe de muis enz input was
--  
+-  als er te veel lag was updaten de lijsten niet goed genoeg aangezien het met delay wordt gedaan maar als die delay niet genoeg is dan vindt de speler geen nieuwe waarden oplsosing is dus om te controleren of de lijst die er is overeenkomt met de nieuwe speler lijst
 
 
 ## conclusie
