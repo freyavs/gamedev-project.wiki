@@ -31,6 +31,13 @@ het ding is dat nu er dus een server functie wordt opgeroepen die dus voor alle 
 - gewoon tekst op loading zetten bij "join session" button ipv sessions found
 - bij lobby moeten eigenlijk de spelers mss wel best verdwijnen, makkelijk bij host omdat die gewoon een knop heeft maar client ziet er eig niet raar uit als server op de knop heeft gedrukt 
 
+### eind menu restart button
+Ok hier is het doel dus dat de speler terug naar main menu kan gaan en een nieuwe game starten
+er zijn direct al een paar problemen:
+- als speler weggaat zal die speler zijn eindscore niet gezien worden: oplossing is dus een playerlist bijhouden met alle spelers vanaf het begin..
+- openlevel is blijkbaar niet genoeg: oplossing is destroysession bij het laden van mainmenu
+- als host weggaat sluit ue af met een error: oplossing is hier zorgen dat als de host sluit dat eerst alle andere spelers worden teruggestuurd ook, extra met een error message dat de host het spel heeft verlaten
+
 
 ## conclusie
 - Iets maken voor multiplayer is veel meer werk in de achtergrond, je wilt bv iets simpels doen maar je moet altijd denken op welke manier wil ik dat client en servermet elkaar communiceren en uitproberen wat werkt of niet - want je moet bij veel functies vaak kijjken welke replicate je nodig hebt etc
