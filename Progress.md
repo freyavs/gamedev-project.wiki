@@ -29,7 +29,8 @@ Ok hier is het doel dus dat de speler terug naar main menu kan gaan en een nieuw
 er zijn direct al een paar problemen:
 - als speler weggaat zal die speler zijn eindscore niet gezien worden: oplossing is dus een playerlist bijhouden met alle spelers vanaf het begin..
 - openlevel is blijkbaar niet genoeg: oplossing is destroysession bij het laden van mainmenu
-- als host weggaat sluit ue af met een error: oplossing is hier zorgen dat als de host sluit dat eerst alle andere spelers worden teruggestuurd ook, extra met een error message dat de host het spel heeft verlaten
+- als host weggaat sluit ue af met een error: oplossing is hier zorgen dat als de host sluit dat eerst alle andere spelers worden teruggestuurd ook, extra met een error message dat de host het spel heeft verlaten, hoe: gebruik authority switch om afhankelijk van de speler ander gedrag te tonen op mouseclick, als het een gewone speler is kan die gewoon openLevel mainmenu doen, bij server vraag je alle controller klassen op en roep je voor allemaal de leavesessioninprogress node op (behalve voor de server zelf) en dan geef je de server een kleine delay waarna hij zelf ook naar mainmenu gaaat. delay is nodig of anders hebben de andere spelers nog niet de tijd gehad om het spel te verlaten en loopt het fout
+- error message tonen als host spel verlaten heeft werkt door een option string mee tegeven bij het openen van main menu "hostLeft", dan gebruiken we een switchOnString om te kijken of we een error message moeten tonen
 
 
 ## conclusie
