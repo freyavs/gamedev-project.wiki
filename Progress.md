@@ -32,6 +32,10 @@ er zijn direct al een paar problemen:
 - als host weggaat sluit ue af met een error: oplossing is hier zorgen dat als de host sluit dat eerst alle andere spelers worden teruggestuurd ook, extra met een error message dat de host het spel heeft verlaten, hoe: gebruik authority switch om afhankelijk van de speler ander gedrag te tonen op mouseclick, als het een gewone speler is kan die gewoon openLevel mainmenu doen, bij server vraag je alle controller klassen op en roep je voor allemaal de leavesessioninprogress node op (behalve voor de server zelf) en dan geef je de server een kleine delay waarna hij zelf ook naar mainmenu gaaat. delay is nodig of anders hebben de andere spelers nog niet de tijd gehad om het spel te verlaten en loopt het fout
 - error message tonen als host spel verlaten heeft werkt door een option string mee tegeven bij het openen van main menu "hostLeft", dan gebruiken we een switchOnString om te kijken of we een error message moeten tonen (dit in mainmenugamemode)
 
+### nog fixes:
+- het eind menu kunnen tonen en verbergen want er was wat problemen met hoe de muis enz input was
+-  
+
 
 ## conclusie
 - Iets maken voor multiplayer is veel meer werk in de achtergrond, je wilt bv iets simpels doen maar je moet altijd denken op welke manier wil ik dat client en servermet elkaar communiceren en uitproberen wat werkt of niet - want je moet bij veel functies vaak kijjken welke replicate je nodig hebt etc
