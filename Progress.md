@@ -6,6 +6,8 @@ of je speelt via de executable maar daar kan je maar 1 tegelijk van openen?
 ### fix: eind tijden updaten als nieuwe speler eindigt
 het ding is dat nu er dus een server functie wordt opgeroepen die dus voor alle spelers zegt dat ze hun lijsten moeten updaten maar volgens mij is er wss wel een betere optimalere manier om dit te doen. Technisch gezien zou het beter zijn om de sort array enkel bij de initiele ending te doen en vanaf dan kan je gewoon spelers toevoegen aan de eindlijst maar jaaaa
 
+punt is zou beter geweest zijn met repnotify wtf
+
 
 # Nieuw groot deel: sessies (games hosten, kiezen etc)
 
