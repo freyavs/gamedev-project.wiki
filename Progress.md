@@ -13,8 +13,8 @@ het ding is dat nu er dus een server functie wordt opgeroepen die dus voor alle 
    --> punt is dat het hier beter zou zijn om een soort "ready" feature te maken zodat kleur geupdate wordt voor iedereen als speler op "klaar" drukt en dan komt er bv een vinkje ofzo.. ma tbh het is echt nog veel werk dus geen tijdddd
   --> probleem is enkel server kleur veranderen toont in player lijst, dus er is nog iets fout: oplossing was server-functio oproepen vanuit de widget en niet vanuit de lobbycontroller
  --> nog probleem: bij spawnen wordt enkel lokale speler zijn kleur upgedate - met repNotify kleur instellen door een on-server functie vqn de charater aan te roepen vanuit controller 
-- volgende punt was zorgen dat een speler niet een sessie kan joinen die ondertussen al gestart is: destroySession zodat ie niet meer zichtbaar is en kick speler als hij toch nog kon joinen
-- ook bij het joinen moet speler  naam geupdate worden maar die zit in player state
+- volgende punt was zorgen dat een speler niet een sessie kan joinen die ondertussen al gestart is: destroySession zodat ie niet meer zichtbaar is en kick speler als hij toch nog kon joinen (in thirdpersongamemode controleren of als hij joint het aantal spelers niet meer is dan het aantal spelers dat verwacht wordt - je kan aan gamemode namelijk variabelen meegeven dus je kan meegeven met hoeveel spelers de sessie gestart is)
+- ook bij het joinen moet speler naam geupdate worden maar die zit in player state
 
 ## widgets opkuisen
 ### estetic
