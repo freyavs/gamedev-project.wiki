@@ -1,10 +1,3 @@
-
-https://www.youtube.com/watch?v=GcZQ2o6LpDI&ab_channel=RyanLaley part 1 - goes through replicate etc, says there might be problems with sprinting between client and server etc, so tested this out but as my sprinting and jumping is not caused because of a local input, there's no problems with replicate
-
-https://www.youtube.com/watch?v=Q8lpq6Fg7lY&ab_channel=RyanLaley part 2 - optimizing with relevancy (what data should be sent to server/client or not) - for now i will wait with this as it isnt critical to the functioning of the project
-
-https://www.youtube.com/watch?v=kOZeGgh24Yc&ab_channel=RyanLaley part 4 - how to sync values across multiple clients and the server using the rep-notify feature. This is actually handy for syncing the timers between all clients. Because now, the timer starts at different times etc, it would be better if only the server has control of the timer. - problem is that timer code is in thirdpersoncharacter, so anyway the timers wont sync up, for this we will have to have some more central logic, will see if thistutorial talks about it
-
 ### fix: eind tijden updaten als nieuwe speler eindigt
 het ding is dat nu er dus een server functie wordt opgeroepen die dus voor alle spelers zegt dat ze hun lijsten moeten updaten maar volgens mij is er wss wel een betere optimalere manier om dit te doen. Technisch gezien zou het beter zijn om de sort array enkel bij de initiele ending te doen en vanaf dan kan je gewoon spelers toevoegen aan de eindlijst maar jaaaa
 
