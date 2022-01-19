@@ -30,4 +30,7 @@ Como ultima prueba, el jugador tendrá que encontrar el lingote dorado para gana
 ## El fin
 Cuando el jugador llega a tocar el lingote dorado, ha ganado y se acaba el juego. Vera una lista de los jugadores ya acabados, para ver quien era lo más rápido.
 
+![Captura3](https://user-images.githubusercontent.com/56410697/150217722-817e51f9-0e09-4e4f-9a82-6e46999450be.PNG)
+
+
 
