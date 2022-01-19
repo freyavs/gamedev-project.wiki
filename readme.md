@@ -1,42 +1,28 @@
 
-#### Menú Lobby (Jan 10)
-Para entrar en el lobby, en OnlineGameInstance tenemos unas funciones hostSession y joinSession. El hostSession tiene que abrir el nivel de Lobby, y el joinSession automáticamente se une al servidor.
 
-##### Diseño del nivel
-Aquí he seguido el diseño del tutorial, a la derecha hay una venta donde entran los jugadores y vemos los personajes. A la izquierda hay el menú widget, donde los jugadores podrán ver la lista de jugadores. Es importante ponder la visibilidad del canvas en "visible" y no en "not hit-testable" para que el jugador no puede entrar en la ventana a la derecha.
 
-Tuve que añadir un LobbyController y un LobbyCharacter para que no entra la lógica del juego en el nivel del Lobby. En el nivel ponemos 5 PlayerSpawns y una cámara fija desde donde los jugadores pueden ver el Lobby.
+## Postproducción (Jan 15)
+#### Pruebas
+Para probar el juego, he puesto un lingote de oro ya entes del laberinto para poder hacer las pruebas fácilmente.
 
-##### Botón para empezar el juego
-Aquí necesitamos ejecutar un comando que hace un "servertravel" al nivel con el castillo.
+En el menú principal, no me daba cuenta de como probar que sale el error cuando hay un problema con las sesiones en el menú principal. Porque aunque ponía el ordenador en modo, algunas cosas seguían funcionando porque estamos en LAN y no en una conexión de Steam. 
 
-##### Lista de jugadores
-En el lobby también queremos mostrar la lista de jugadores que ha entrado. Para eso necesitamos guardar una lista de estructuras (PlayerInfo) que guardan alguna información sobre el jugador, como el color que ha elegido y su nombre.
+#### Mejoras después de probar el juego
 
-Cuando entra un jugador, hay una función "onPostLogin" que lo detecta. Ahí tenemos que ir añadiendo el jugador a la lista de los jugadores conectados, y hacer una lista de PlayerInfo de los mismos jugadores conectados. Aquí también tenemos que usar comunicación adecuada entre los clientes y el servidor.
-
-##### Elegir color
-Ya que no hay un widget para elegir un color, puse 3 controles deslizantes para cada los canales RGB. Aquí también era un poco difícil hacer que estos eventos se comuniquen bien, porque al principio solamente cambiar el color del jugador servidor se mostraba en la lista. La solución era llamar a una función de "run on Server" desde el widget y no desde el controlador. Así que al cambiar el color, desde el widget llamamos a una función que actualiza el nuevo color en el servidor también.
-
-Al salir del lobby y entrar el juego el personaje tiene que tener ese color. Eso lo hacemos por guardar el color en el GameState (ya que este se queda por todos los niveles). Al principio solamente el jugador local podía ver su cambio de color - lo que hacemos poniéndole un material al jugador su malla y el material tiene un parámetro de vector que indica el color. Lo que teniamos que hacer es desde el controlador, llamar a una función del ThirdPersonCharacter con la opcion
-
-#### Jugador no puede entrar una sesión ya empezada (Jan 14)
-
-#### Mejorar los widgets (Jan 14)
-- main en lobby
-- loading screens
-- end menu
-
-## Postproducción
-
-### Cámara del lobby
+##### Cámara del lobby
 La cámara en el lobby funcionaba para el servidor o el host, pero cuando entraba un cliente después de más o menos un segundo la cámara estaba yendo al cuerpo del jugador. Para hacer que no se mueva la cámara al entrar en el lobby, tuve que desactivar la opción "auto manage active camera" en el controlador.
 
-- camera in lobby sprong altijd binnen het lichaam, moest een instelling uitzetten
-- kleur van spelers die geen kleur hebben gekozen is zwart in de server
-- error msg testen maar dat gaat niet
-- restart button
-- quit button
-- eind menu eind tijd en tijd in lijst komen niet overeen
-- eind menu is d emuis niet zichtbaar dus dit moet beter kunnen
-- wss wordt je ook nog teruggestuurd door gele potion, eind menu moet gewoon muis enz gefixt worden
+#### Colores por defecto
+Al probar un poco el lobby, me di cuenta de que cuando un cliente no elige un color, el servidor lo verá como negro. Por eso, al entrar en el lobby ya le tenemos que dar un color predeterminado a los jugadores - en este caso blanco/gris.
+
+#### Tiempos finales en el menú final
+Primero, el tiempo final arriba en el menú y lo que sale en la lista no era igual. Eso fue porque estábamos usando el tiempo del mundo y no el tiempo que tenía el jugador en su PlayerState, así que podría ser que esos dos tiempos tenían un poquito de diferencia porque no se guardan al mismo tiempo.
+
+Y de alguna forma no me di cuenta hasta muy tarde que los tiempos finales aún se estaban actualizando al tocar el oro invisible, así que tuve que arreglar eso también.
+
+#### Cursor e input del menú final
+Al llegar al fin, el jugador no puede tocar los botones porque su input sigue siendo solamente del juego. Así que al tocar el oro se tiene que mostrar el cursor y tener input del UI. También añadí que presionando el botón "esc" o "p" que puedes dejar aparecer y desaparecer el menú final.
+
+#### Lista de jugadores
+
+
