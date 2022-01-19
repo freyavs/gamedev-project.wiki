@@ -11,9 +11,6 @@ punt is zou beter geweest zijn met repnotify wtf
 
 # Nieuw groot deel: sessies (games hosten, kiezen etc)
 
-- lobby maken: lobbycontroller etc, du sin OnlineGameInstance bij hostSession moeten we lobby level openen. Probleem camera lijkt niet te werken voor de clients - de camera verplaatst  nu heb ik gewoon een delay gezet maar moet beter kunnen: opplossing was om auto manage active camera in de controller uit te zetten
-- in lobby opties kunnen kiezen: hier niet maps want we hebben maar 1 level, hopelijk gaan ze wel een kleur van skin kunnen instellen
-  --> belangrijk om canvas visibility op visible te zetten en niet op not hit-testable zodat de muis zichtbaar blijft
 - start match button: execute commando, TODO loading screen want nu ziet het er wat raar uit
 - player list die kleur, naam en kijkt of speler klaar is
 - kleur instellen: er is geen widget voor dus 3 sliders, en dan instellen dat character verandert van kleur
